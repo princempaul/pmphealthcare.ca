@@ -10,6 +10,9 @@ detail, no keys, no account ids (this repo is public).
   accessibility and speed pass (external images, structured data, sitemap); WebP images; photo
   service cards and a mobile hero fix; booking form connected to the live portal intake
   (`web-request`); privacy page with consent wording; contact email changed to `clinic@`.
+- 2026-11-30, on the branch: hero headline capped at 4.2rem (was 5.6rem) so the buttons and trust
+  bar sit above the fold at 1440x900; removed the "Headshot goes here" label that showed on the
+  live page. Phone layout unchanged. Checked in a headless browser at 1440 and 390 wide.
 - `CLAUDE.md` and this file were added on branch `claude/dreamy-planck-9m88vg`. Not merged until
   Paul says so.
 
@@ -18,7 +21,11 @@ detail, no keys, no account ids (this repo is public).
 The repo doesn't track these. The Launch board in Notion "PMP Operator" is the source of truth.
 Nothing is recorded here yet, so add a line when you leave something half done:
 
-- (none recorded)
+- Your Nurse Practitioner section still shows an empty navy box where a headshot belongs. It needs
+  a real photo from Paul (WebP, 4:5, under about 80 KB). Don't use a stock photo.
+- Comparison table figures (walk-in "1-3 hours", virtual platforms "$50-$100", "within 3 days",
+  "30-45 min") aren't sourced in the repo. Paul to confirm they are still true.
+- The medication-review card photo is very dark and reads as empty. A lighter image would help.
 
 ## Decisions to remember
 
